@@ -17,3 +17,4 @@ Negatives
 
 * Does not support uploading at all :-/
 * No nested pages
+* No comments (inline of page scoped)
