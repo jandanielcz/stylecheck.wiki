@@ -2,9 +2,9 @@ Welcome to the stylecheck wiki!
 
 I am just testing wiki functionality here.
 
-Can I make page up front? [[Conding style]]
+Can I make page up front? [[Conding style]] ✅
 
-Can I make nested pages? [[Where/Will/This/GO?]]
+Can I make nested pages? [[Where/Will/This/GO?]] ❌
 
 
 TODO
@@ -15,4 +15,5 @@ TODO
 Negatives
 ---------
 
-* [ ] Does not support uploading at all :-/
+* Does not support uploading at all :-/
+* No nested pages
